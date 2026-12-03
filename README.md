@@ -17,8 +17,8 @@
 <tr>
 <td width="50%" align="left" valign="top">
 <img src="https://raw.githubusercontent.com/muuuez/muuuez/main/assets/table-spacer.svg" width="440" height="1" alt=""><br>
-<strong>🧩 Frameworks</strong><br><br>
-<img alt="React and Vite" src="https://skillicons.dev/icons?i=react,vite&amp;theme=dark">
+<strong>🧩 Frameworks &amp; Libraries</strong><br><br>
+<img alt="React, Next.js, Tailwind CSS, Vite, Electron, and Three.js" src="https://skillicons.dev/icons?i=react,nextjs,tailwind,vite,electron,threejs&amp;theme=dark&amp;perline=6">
 </td>
 <td width="50%" align="right" valign="top">
 <img src="https://raw.githubusercontent.com/muuuez/muuuez/main/assets/table-spacer.svg" width="440" height="1" alt=""><br>
