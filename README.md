@@ -15,30 +15,45 @@
 
 <table width="100%">
 <tr>
-<td width="50%" valign="top">
-<h3>💻 Programming Languages</h3>
+<td width="50%" align="left" valign="top">
+<img src="https://raw.githubusercontent.com/muuuez/muuuez/main/assets/table-spacer.svg" width="440" height="1" alt=""><br>
+<strong>🧩 Frameworks</strong><br><br>
+<img alt="React and Vite" src="https://skillicons.dev/icons?i=react,vite&amp;theme=dark">
+</td>
+<td width="50%" align="right" valign="top">
+<img src="https://raw.githubusercontent.com/muuuez/muuuez/main/assets/table-spacer.svg" width="440" height="1" alt=""><br>
+<strong>💻 Programming Languages</strong><br><br>
 <img alt="TypeScript, JavaScript, and C++" src="https://skillicons.dev/icons?i=ts,js,cpp&amp;theme=dark">
 </td>
-<td width="50%" align="right" valign="top">
-<h3>🧩 Frameworks &amp; Runtime</h3>
-<img alt="Node.js, React, and Vite" src="https://skillicons.dev/icons?i=nodejs,react,vite&amp;theme=dark">
-</td>
 </tr>
+</table>
+
+<table width="100%">
 <tr>
-<td width="50%" valign="top">
-<h3>🛠️ Development Tools</h3>
+<td width="50%" align="left" valign="top">
+<img src="https://raw.githubusercontent.com/muuuez/muuuez/main/assets/table-spacer.svg" width="440" height="1" alt=""><br>
+<strong>⚙️ Runtime</strong><br><br>
+<img alt="Node.js" src="https://skillicons.dev/icons?i=nodejs&amp;theme=dark">
+</td>
+<td width="50%" align="right" valign="top">
+<img src="https://raw.githubusercontent.com/muuuez/muuuez/main/assets/table-spacer.svg" width="440" height="1" alt=""><br>
+<strong>🛠️ Development Tools</strong><br><br>
 <img alt="VS Code, Visual Studio, Git, and GitHub" src="https://skillicons.dev/icons?i=vscode,visualstudio,git,github&amp;theme=dark">
 </td>
-<td width="50%" align="right" valign="top">
-<h3>🚀 Deployment</h3>
+</tr>
+</table>
+
+<table width="100%">
+<tr>
+<td width="50%" align="left" valign="top">
+<img src="https://raw.githubusercontent.com/muuuez/muuuez/main/assets/table-spacer.svg" width="440" height="1" alt=""><br>
+<strong>🚀 Deployment</strong><br><br>
 <img alt="Vercel" src="https://skillicons.dev/icons?i=vercel&amp;theme=dark">
 </td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<h3>🔌 Hardware Projects</h3>
+<td width="50%" align="right" valign="top">
+<img src="https://raw.githubusercontent.com/muuuez/muuuez/main/assets/table-spacer.svg" width="440" height="1" alt=""><br>
+<strong>🔌 Hardware Projects</strong><br><br>
 <img alt="Arduino" src="https://skillicons.dev/icons?i=arduino&amp;theme=dark">
 </td>
-<td width="50%"></td>
 </tr>
 </table>
