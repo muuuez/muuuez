@@ -48,7 +48,7 @@
 <td width="50%" align="left" valign="top">
 <img src="https://raw.githubusercontent.com/muuuez/muuuez/main/assets/table-spacer.svg" width="440" height="1" alt=""><br>
 <strong>🚀 Deployment</strong><br><br>
-<img alt="Vercel" src="https://skillicons.dev/icons?i=vercel&amp;theme=dark">
+<img alt="Vercel and AWS" src="https://skillicons.dev/icons?i=vercel,aws&amp;theme=dark">
 </td>
 <td width="50%" align="right" valign="top">
 <img src="https://raw.githubusercontent.com/muuuez/muuuez/main/assets/table-spacer.svg" width="440" height="1" alt=""><br>
