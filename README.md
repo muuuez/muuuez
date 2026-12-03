@@ -11,11 +11,10 @@
 
 <br>
 
-<!-- Replace every YOUR_GITHUB_USERNAME below with your GitHub username. -->
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/YOUR_GITHUB_USERNAME/output/snake-dark.svg">
-    <img width="100%" alt="Animated snake eating GitHub contribution squares" src="https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/YOUR_GITHUB_USERNAME/output/snake.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/muuuez/muuuez/output/snake-dark.svg">
+    <img width="100%" alt="Animated snake eating GitHub contribution squares" src="https://raw.githubusercontent.com/muuuez/muuuez/output/snake.svg">
   </picture>
 </p>
 
