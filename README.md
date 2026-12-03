@@ -38,7 +38,7 @@
 <td width="50%" align="right" valign="top">
 <img src="https://raw.githubusercontent.com/muuuez/muuuez/main/assets/table-spacer.svg" width="440" height="1" alt=""><br>
 <strong>🛠️ Development Tools</strong><br><br>
-<img alt="VS Code, Visual Studio, Git, and GitHub" src="https://skillicons.dev/icons?i=vscode,visualstudio,git,github&amp;theme=dark">
+<img alt="VS Code, Visual Studio, Git, GitHub, and Figma" src="https://skillicons.dev/icons?i=vscode,visualstudio,git,github,figma&amp;theme=dark">
 </td>
 </tr>
 </table>
