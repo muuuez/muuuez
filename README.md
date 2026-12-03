@@ -1,6 +1,6 @@
 <h1 align="center">Hey, I’m Mueez 👋</h1>
 
-<p align="center">I build interactive web projects and explore what I can make with code, from dashboards to RFID self-checkout.</p>
+<p align="center">I build interactive websites and web apps.</p>
 
 <p align="center">
   <img alt="Discord username: calsyx" src="https://img.shields.io/badge/Discord-calsyx-5865F2?logo=discord&amp;logoColor=white">
@@ -27,7 +27,7 @@
 <tr>
 <td width="50%" valign="top">
 <h3>🛠️ Development Tools</h3>
-<img alt="VS Code, Git, and GitHub" src="https://skillicons.dev/icons?i=vscode,git,github&amp;theme=dark">
+<img alt="VS Code, Visual Studio, Git, and GitHub" src="https://skillicons.dev/icons?i=vscode,visualstudio,git,github&amp;theme=dark">
 </td>
 <td width="50%" align="right" valign="top">
 <h3>🚀 Deployment</h3>
@@ -35,10 +35,10 @@
 </td>
 </tr>
 <tr>
-<td colspan="2" valign="top">
+<td width="50%" valign="top">
 <h3>🔌 Hardware Projects</h3>
 <img alt="Arduino" src="https://skillicons.dev/icons?i=arduino&amp;theme=dark">
-<p>ESP32, RFID, and touchscreen</p>
 </td>
+<td width="50%"></td>
 </tr>
 </table>
